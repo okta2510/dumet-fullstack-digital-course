@@ -76,3 +76,6 @@ Initial Next.js scaffold, homepage shell, database schema and CI added. Status I
 
 ### M01 checkpoint 2
 CI run 49118882575 succeeded for 6857717 (install, lint, typecheck, basic test, build). Added initial SQL migration, local-only draft seed, and database env schema. New checkpoint requires CI and migration smoke test. Official assets, shadcn and authenticated layouts still pending. M01 remains in progress.
+
+### M01 checkpoint 3
+CI 49122173272 passed for 5ed8fd3. Added in-memory migration test and responsive student/admin preview layouts without privileged data or actions. New CI pending. Authentication required before adding protected features. Official logo and shadcn remain pending.

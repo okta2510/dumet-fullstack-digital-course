@@ -1,0 +1,1 @@
+export default function Page(){return <section><h1 className="text-3xl font-bold">Dashboard Admin</h1><p className="mt-4">Preview layout saja. Tidak ada data atau tindakan administratif yang tersedia sebelum autentikasi diterapkan.</p></section>}
