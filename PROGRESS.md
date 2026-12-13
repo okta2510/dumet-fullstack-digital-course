@@ -73,3 +73,6 @@ Record date, commit SHA, actual validation results, blockers and next task. Prod
 
 ## M01 partial implementation
 Initial Next.js scaffold, homepage shell, database schema and CI added. Status IN PROGRESS / validation blocked locally by GitHub DNS. No dependency install, lint, typecheck or build verified. Missing official assets, shadcn, dark mode, full layouts, migrations, seed and env validation. CI results pending. M02–M07 not started.
+
+### M01 checkpoint 2
+CI run 49118882575 succeeded for 6857717 (install, lint, typecheck, basic test, build). Added initial SQL migration, local-only draft seed, and database env schema. New checkpoint requires CI and migration smoke test. Official assets, shadcn and authenticated layouts still pending. M01 remains in progress.
