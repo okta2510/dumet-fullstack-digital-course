@@ -91,3 +91,25 @@ Keep mock data clearly labeled and replace with database-backed content before l
 - [ ] Screens reviewed before production release.
 
 This document is a design specification, not an implemented UI or approved visual mockup.
+
+## 11. Homepage reference — Stitch export (2026-12-13)
+This user-supplied design supersedes the earlier homepage wireframe, not the security or functional requirements. Source: stitch_yanginibeda_academy_platform.zip / code.html. Reimplement in React components; do not copy browser-extension scripts, CDN Tailwind runtime or unverified external images. The original HTML is not committed in this update.
+
+### Exact visual tokens
+Inter for headings/body/labels; JetBrains Mono for code. H1 desktop 48/56px weight 700, mobile 32/40; H2 32/40; H3 22/28 weight 600; body 16/24 or 18/28; labels 13–14px. Radius 4/8/12/16px. Spacing 4/8/12/16/24/32/48/64/96px. Light primary tint #EFF6FF; success bg #DCFCE7 and text #166534. Other light/dark tokens match section 2. Transition 150–200ms. Header sticky 64px.
+
+### Homepage component order
+1. SiteHeader: official logo instead of YB placeholder; Kelas, Produk Digital, Tentang, Masuk; mobile menu.
+2. HeroSection: white background, badge Kurikulum Pemula • Bahasa Indonesia, headline Belajar Fullstack dari Nol, two CTAs and dark code preview showing src/app/api/kelas/route.ts, HTTP 200 OK. Example code is illustrative, not an API contract.
+3. AnnouncementBar: blue strip Info & Update with batch/product announcements. Pause control and static fallback for reduced motion; no duplicated accessible text.
+4. BenefitsStrip: Live Mentoring, Project-Based, Beginner-Friendly.
+5. FeaturedCourses: dotted light background, three responsive cards, thumbnails, level, seat status, description, date/time/session count, regular and private prices, Detail Kelas. Use actual database values.
+6. LearningJourney: white background, four numbered steps Dasar, Frontend, Backend, Deploy; curriculum link.
+7. DigitalProducts: three cards with image, type, access description, IDR price and product CTA.
+8. InstructorSection: image, skill tags, bio and profile link.
+9. FAQSection: accordion, prerequisites, live schedule, access, payment and refund.
+10. ClosingCTA: blue background, Mulai belajar dengan project nyata, Pilih Kelas.
+11. SiteFooter: brand, navigation, contact, legal, copyright.
+
+### Data and scope decisions
+Stitch contains sample instructor Raka Pratama, generated portrait, January/February 2027 dates, prices, seats, contact and refund terms. Treat all as demo fixtures, not approved facts. Replace with verified owner profile and actual product/batch data. PostgreSQL may be curriculum content; application persistence remains Turso SQL. Private 1-on-1 pricing is visible in reference but was not confirmed in original live-batch scope: do not enable private booking or payment until owner confirms; hide or show inquiry-only with approval. DOKU methods depend on actual merchant configuration. Do not publish sample refund policy as binding. Replace unverified remote image URLs with approved assets. Use responsive 1/2/3-column grids and stacked mobile hero; verify 375/768/1440px. No new dependencies for ticker or carousel unless needed.
