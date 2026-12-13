@@ -85,3 +85,6 @@ CI 49122954894 passed for 27367b7. Added Google Auth.js sign-in, verified email 
 
 ### M02 checkpoint 2
 CI 49155395502 passed for 14e2db4. Added explicit server-side authorization helpers, protected profile, role-aware navigation and operator-only admin grant CLI (existing Google user required). New CI pending. Database sessions, OAuth end-to-end, Turnstile and authorization integration tests still pending. Admin grant is manual, not automatic from email allowlist.
+
+### M02 checkpoint 3
+CI 49157566837 passed for 13ecea0. Added Auth.js Drizzle adapter, database sessions, account schema and tracked transactional migrations. New CI pending. Existing JWT-only users may require operator-reviewed account linking; automatic email linking deliberately disabled. OAuth runtime, migration upgrade test, Turnstile and authorization integration tests pending. No deployment.

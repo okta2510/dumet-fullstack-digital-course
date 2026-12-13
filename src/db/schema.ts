@@ -1,3 +1,6 @@
-import { sqliteTable, text, integer } from 'drizzle-orm/sqlite-core';
-export const users = sqliteTable('users',{id:text('id').primaryKey(),email:text('email').notNull().unique(),role:text('role',{enum:['admin','student']}).notNull().default('student')});
+import { sqliteTable, text, integer, uniqueIndex } from 'drizzle-orm/sqlite-core';
+export const users = sqliteTable('users',{id:text('id').primaryKey().$defaultFn(()=>crypto.randomUUID()),email:text('email').notNull().unique(),name:text('name'),image:text('image'),emailVerified:integer('emailVerified',{mode:'timestamp_ms'}),role:text('role',{enum:['admin','student']}).notNull().default('student')});
 export const products = sqliteTable('products',{id:text('id').primaryKey(),slug:text('slug').notNull().unique(),title:text('title').notNull(),price:integer('price').notNull(),published:integer('published',{mode:'boolean'}).notNull().default(false)});
+
+export const accounts = sqliteTable('accounts',{userId:text('userId').notNull().references(()=>users.id,{onDelete:'cascade'}),type:text('type').notNull(),provider:text('provider').notNull(),providerAccountId:text('providerAccountId').notNull(),refresh_token:text('refresh_token'),access_token:text('access_token'),expires_at:integer('expires_at'),token_type:text('token_type'),scope:text('scope'),id_token:text('id_token'),session_state:text('session_state')},t=>[uniqueIndex('account_provider_id').on(t.provider,t.providerAccountId)]);
+export const sessions = sqliteTable('sessions',{sessionToken:text('sessionToken').primaryKey(),userId:text('userId').notNull().references(()=>users.id,{onDelete:'cascade'}),expires:integer('expires',{mode:'timestamp_ms'}).notNull()});
