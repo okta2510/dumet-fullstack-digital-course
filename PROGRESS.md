@@ -82,3 +82,6 @@ CI 49122173272 passed for 5ed8fd3. Added in-memory migration test and responsive
 
 ### M02 initial authentication checkpoint
 CI 49122954894 passed for 27367b7. Added Google Auth.js sign-in, verified email requirement, Turso user provisioning, JWT session, server-side role lookup and protected dashboard layouts. JWT sessions are an interim choice; database sessions, admin provisioning, authorization tests, Turnstile and OAuth live verification remain pending. M01 branding/shadcn outstanding. New CI pending. No production deployment.
+
+### M02 checkpoint 2
+CI 49155395502 passed for 14e2db4. Added explicit server-side authorization helpers, protected profile, role-aware navigation and operator-only admin grant CLI (existing Google user required). New CI pending. Database sessions, OAuth end-to-end, Turnstile and authorization integration tests still pending. Admin grant is manual, not automatic from email allowlist.
