@@ -1,0 +1,2 @@
+# Proposed API
+GET /api/catalog/products, /api/catalog/courses (public). POST /api/orders, /api/payments/doku/checkout (student). POST /api/webhooks/doku (verified provider). GET /api/me/orders, /api/me/entitlements. POST /api/downloads/:assetId/access, /api/ai/chat, /api/assignments/:id/submissions. Admin CRUD /api/admin/products, /api/admin/courses, /api/admin/batches; PATCH /api/admin/ai/settings. Validate Zod, RBAC, ownership and structured errors. Contracts tentative.

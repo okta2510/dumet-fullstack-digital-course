@@ -1,0 +1,2 @@
+# Security
+Public repository: no real credentials. Server RBAC, secure sessions, CSRF, rate limits and Turnstile verification. Private R2 objects with short-lived signed URLs after entitlement checks. DOKU signature, amount, replay and concurrency checks. AI endpoint SSRF prevention, encrypted secrets and privacy controls. Release gates: auth, payment sandbox, duplicate grant, seat capacity, expiry, AI privacy, backup, monitoring, legal approval and explicit production activation.

@@ -1,0 +1,2 @@
+# Testing
+Unit: prices, expiry, quota, state transitions. Integration: Turso constraints, OAuth, DOKU sandbox, signature/replay, private storage and AI proxy. E2E: browse, login, buy, receive access, join class/download. Adversarial: last-seat race, cross-user access, amount mismatch, duplicate webhook, expired access, SSRF and prompt injection. Run lint/typecheck/test/build and review release gates.

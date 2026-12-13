@@ -1,0 +1,3 @@
+# Database
+Turso SQL / Drizzle. Tables: users, accounts, sessions, products, product_prices, product_grants, digital_assets, orders, order_items, payments, payment_events, courses, modules, lessons, batches, class_sessions, seat_reservations, enrollments, attendances, assignments, submissions, lesson_progress, entitlements, download_logs, ai_providers, ai_settings, ai_conversations, ai_messages, ai_usage, audit_logs, email_jobs.
+Unique order numbers, payment event fingerprints, user/batch enrollment and source-item/resource grants. Snapshot prices and access policies. Atomic capacity reservation and payment fulfillment; verify transaction semantics. Index foreign keys. Conceptual schema only.

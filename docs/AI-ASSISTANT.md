@@ -1,0 +1,2 @@
+# AI Mentor
+Configurable provider, base URL, API key, model, temperature, token limits and quota. Default disabled. Server-only encrypted secrets. Authenticate and check course entitlement; retrieve only authorized lesson context. No arbitrary tools, terminal, database credentials or other students' data. Protect custom endpoints with HTTPS allowlist, SSRF protections, DNS and redirect checks. Treat lesson/user input as untrusted. Audit usage and define retention before launch.

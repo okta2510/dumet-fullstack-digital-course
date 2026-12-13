@@ -1,0 +1,2 @@
+# DOKU
+Use sandbox first. Authenticate buyer, calculate IDR total server-side, reserve batch seat, create pending order and hosted checkout. Browser redirect is not proof of payment. Verify webhook signature per current official DOKU documentation, match amount/currency/reference, deduplicate events and grant entitlement/enrollment exactly once. Reconcile pending orders, handle late payments and expired reservations without overselling, audit refund decisions. Production activation requires approval. API contract not yet verified.

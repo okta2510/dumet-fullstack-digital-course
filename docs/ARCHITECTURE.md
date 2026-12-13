@@ -1,0 +1,2 @@
+# Architecture
+Modular monolith: Next.js App Router, TypeScript, Tailwind, shadcn/ui, Vercel; Turso/libSQL with Drizzle; Auth.js Google OAuth; Cloudflare Turnstile and proposed private R2 storage. Separate feature modules for auth, commerce, payments, LMS, downloads and AI. Server-side provider adapters for DOKU, storage, AI and email. Use IDR and UTC timestamps displayed in Asia/Jakarta. Verify external API contracts before implementation.
