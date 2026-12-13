@@ -23,3 +23,6 @@ Production payments disabled until release approval.
 
 ## Teaching MVP scope update
 Canonical milestones are M00–M07 in PROGRESS.md and docs/ROADMAP.md, superseding earlier numbering. Retain live batches, digital products, Google OAuth, DOKU, private downloads, configurable access, attendance, assignments, progress, simple certificates, coupons, audited manual refunds, SMTP, admin reports and configurable AI tutor. Use simple CRUD and manual meeting/recording URLs. Defer marketplace, subscriptions and advanced automation. Security and release gates remain mandatory.
+
+## Implementation guide
+Follow [M01–M07 implementation guide](docs/IMPLEMENTATION.md) sequentially. Track actual execution in [PROGRESS.md](PROGRESS.md).
