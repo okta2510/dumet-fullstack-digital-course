@@ -9,3 +9,6 @@ Lifetime, duration from payment, duration after course end or fixed cutoff. Snap
 Coupons, certificates, bundles, analytics, affiliate, subscriptions and multi-instructor.
 ## Pending
 Meeting provider, recording storage, domain, assignment format, email, AI quota, refund and tax policy.
+
+## Teaching MVP scope update
+Canonical milestones are M00–M07 in PROGRESS.md and docs/ROADMAP.md, superseding earlier numbering. Retain live batches, digital products, Google OAuth, DOKU, private downloads, configurable access, attendance, assignments, progress, simple certificates, coupons, audited manual refunds, SMTP, admin reports and configurable AI tutor. Use simple CRUD and manual meeting/recording URLs. Defer marketplace, subscriptions and advanced automation. Security and release gates remain mandatory.
