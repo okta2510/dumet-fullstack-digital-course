@@ -70,3 +70,6 @@ M01–M07 not started. Supersedes earlier milestone numbering.
 - [ ] Validate, record evidence and commit checkpoint
 
 Record date, commit SHA, actual validation results, blockers and next task. Production NOT RELEASED. Explicit owner approval required before live payments.
+
+## M01 partial implementation
+Initial Next.js scaffold, homepage shell, database schema and CI added. Status IN PROGRESS / validation blocked locally by GitHub DNS. No dependency install, lint, typecheck or build verified. Missing official assets, shadcn, dark mode, full layouts, migrations, seed and env validation. CI results pending. M02–M07 not started.
