@@ -2,7 +2,7 @@
 
 - [x] M00 documentation baseline (1c044b4)
 
-M01–M07 not started. Supersedes earlier milestone numbering.
+M01 and M02 partially implemented; M03–M07 not started. Supersedes earlier milestone numbering.
 
 ## M01 — Foundation
 - [ ] Next.js, TypeScript, Tailwind, shadcn layouts
@@ -88,3 +88,6 @@ CI 49155395502 passed for 14e2db4. Added explicit server-side authorization help
 
 ### M02 checkpoint 3
 CI 49157566837 passed for 13ecea0. Added Auth.js Drizzle adapter, database sessions, account schema and tracked transactional migrations. New CI pending. Existing JWT-only users may require operator-reviewed account linking; automatic email linking deliberately disabled. OAuth runtime, migration upgrade test, Turnstile and authorization integration tests pending. No deployment.
+
+## Codex handoff
+Latest application commit: 2d70ceeec03b3159d7c726d2ad69fba5d7d42543. CI run 49157690991 completed successfully (lint, typecheck, basic tests, build). This is not OAuth runtime or production acceptance. Continue from main: finish M01 branding/shadcn and environment integration; finish M02 migration upgrade, Google OAuth, authorization and Turnstile tests; then implement M03–M07 sequentially using docs/IMPLEMENTATION.md and AGENTS.md. Commit and validate each checkpoint. Use Node 22 and pnpm; configure .env.local from .env.example, run pnpm db:migrate, then pnpm dev. Grant admin only after Google login via pnpm admin:grant <email>. Never commit credentials. Production NOT RELEASED; no live DOKU or production deployment without explicit approval.
